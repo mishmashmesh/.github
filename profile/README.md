@@ -23,6 +23,12 @@ Old routers and phones become mesh points that keep people connected when the in
 | [net](https://github.com/mishmesh-network/net) | Architecture, documentation and the MMN software (agent, router drivers, images) |
 | [radio](https://github.com/mishmesh-network/radio) | Research notes on radios, mesh networks and related technology |
 
+## Related projects
+
+MishMesh Network (MMN) aims to work with open projects such as [Reticulum](https://reticulum.network/), [Meshtastic®](https://meshtastic.org/), [MeshCore](https://meshcore.io/), [Yggdrasil](https://yggdrasil-network.github.io/), [OpenWrt](https://openwrt.org/), [LibreMesh](https://libremesh.org/), [B.A.T.M.A.N. advanced](https://www.open-mesh.org/), [WireGuard®](https://www.wireguard.com/) and [Matrix](https://matrix.org/). MMN is an independent community project and is not affiliated with or endorsed by them. Full list with licences and trademark notices: [net/docs/related-projects.md](https://github.com/mishmesh-network/net/blob/main/docs/related-projects.md).
+
+<sub>Meshtastic® is a registered trademark of Meshtastic LLC. OpenWrt is a registered trademark of Software Freedom Conservancy. "WireGuard" and the "WireGuard" logo are registered trademarks of Jason A. Donenfeld. Matrix is a trademark of The Matrix.org Foundation. LoRa® is a trademark of Semtech Corporation. Raspberry Pi is a trademark of Raspberry Pi Ltd.</sub>
+
 ## Get involved
 
 - Ask questions and share ideas in [Discussions](https://github.com/mishmesh-network/net/discussions).
