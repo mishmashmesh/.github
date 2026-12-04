@@ -21,5 +21,7 @@ Thank you for helping MishMesh Network. Repositories with their own `CONTRIBUTIN
 - English in code, commits, issues and documentation.
 - Never commit passwords, keys, tokens or personal data.
 - If you used AI assistance, say so in the pull request. You must understand and stand behind every line you submit.
-- By contributing you agree that your work is licensed under the repository's license.
+- By contributing you agree that your work is licensed under the licence of the files you change (see [LICENSING.md](LICENSING.md)).
+- Sign off every commit (`git commit -s`). The `Signed-off-by:` line certifies the [Developer Certificate of Origin](https://developercertificate.org).
+- Do not use the project name or logo outside what [TRADEMARKS.md](TRADEMARKS.md) allows.
 - Follow the [Code of Conduct](CODE_OF_CONDUCT.md).

@@ -34,5 +34,6 @@ MishMesh Network (MMN) aims to work with open projects such as [Reticulum](https
 - Ask questions and share ideas in [Discussions](https://github.com/mishmesh-network/net/discussions).
 - Read the [contributing guide](https://github.com/mishmesh-network/.github/blob/main/CONTRIBUTING.md) and the [code of conduct](https://github.com/mishmesh-network/.github/blob/main/CODE_OF_CONDUCT.md).
 - Report security issues privately, see the [security policy](https://github.com/mishmesh-network/.github/blob/main/SECURITY.md).
+- Licences: [overview](https://github.com/mishmesh-network/.github/blob/main/LICENSING.md). Name and logo: [brand policy](https://github.com/mishmesh-network/.github/blob/main/TRADEMARKS.md).
 
 Contact: info@mishmesh.network
