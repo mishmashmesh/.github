@@ -11,7 +11,7 @@ Old routers and phones become mesh points that keep people connected when the in
   <a href="https://mishmesh.network">Website</a> ·
   <a href="https://map.mishmesh.network">Map</a> ·
   <a href="https://chat.mishmesh.network">Chat</a> ·
-  <a href="https://discord.com/channels/1576352227658825970/1576352228313145346">Discord</a> ·
+  <a href="https://discord.gg/HUt8JbKnfG">Discord</a> ·
   <a href="https://www.youtube.com/@mishmesh.network">YouTube</a> ·
   <a href="https://github.com/mishmesh-network/net/discussions">Discussions</a>
 </p>
