@@ -1,10 +1,10 @@
 # Contributing
 
-Thank you for helping MishMash Mesh. Repositories with their own `CONTRIBUTING.md` add rules on top of this one.
+Thank you for helping MishMesh Network. Repositories with their own `CONTRIBUTING.md` add rules on top of this one.
 
 ## Before you start
 
-- Search existing [issues](https://github.com/search?q=org%3Amishmashmesh&type=issues) and [discussions](https://github.com/orgs/mishmashmesh/discussions).
+- Search existing [issues](https://github.com/search?q=org%3Amishmesh-network&type=issues) and [discussions](https://github.com/mishmesh-network/net/discussions).
 - Small fixes: open a pull request directly.
 - Larger changes: open an issue or discussion first, so we can agree on the approach.
 
